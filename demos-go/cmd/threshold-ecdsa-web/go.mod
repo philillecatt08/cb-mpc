@@ -1,6 +1,6 @@
 module github.com/coinbase/cb-mpc/demo-runner
 
-go 1.24.1
+go 1.25.0
 
 replace github.com/coinbase/cb-mpc/demos-go/cb-mpc-go => ../../cb-mpc-go
 
@@ -29,8 +29,8 @@ require (
 	go.uber.org/multierr v1.9.0 // indirect
 	golang.org/x/crypto v0.45.0 // indirect
 	golang.org/x/net v0.47.0 // indirect
-	golang.org/x/sync v0.18.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.38.0 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
